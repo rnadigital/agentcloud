@@ -30,7 +30,7 @@ export default function AddTask(props) {
 	}, [resourceSlug]);
 
 	useEffect(() => {
-		if (typeof location != undefined) {
+		if (typeof location != "undefined") {
 			const taskId = new URLSearchParams(location.search).get('taskId');
 			if (taskId) {
 				fetchEditData(taskId);
